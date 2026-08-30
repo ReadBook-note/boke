@@ -1,0 +1,27 @@
+统一 RNN 模型训练日志
+============================================================
+训练时间: 20260615_105404
+本次运行目录: generated_boundaries\20260615_105404_ecg5000_lstm
+数据集: ecg5000
+RNN 类型: lstm
+RNN 层名: lstm_feature
+输入形状: (140, 1)
+类别数: 5
+训练集形状: [500, 140, 1]
+测试集形状: [4500, 140, 1]
+归一化: {'normalization': 'none'}
+训练轮数: 15
+批大小: 128
+RNN 单元数: 128
+全连接单元数: 64
+Dropout: 0.2
+测试集准确率: 0.915333
+测试集损失: 0.341683
+模型保存路径: generated_boundaries\20260615_105404_ecg5000_lstm\trained_ecg5000_lstm_model_20260615_105404.h5
+配置保存路径: generated_boundaries\20260615_105404_ecg5000_lstm\config_ecg5000_lstm_20260615_105404.json
+历史保存路径: generated_boundaries\20260615_105404_ecg5000_lstm\history_ecg5000_lstm_20260615_105404.npz
+预处理数据路径:
+  train_images: prepared_data\ecg5000\ecg5000_train_images.npy
+  train_labels: prepared_data\ecg5000\ecg5000_train_labels.npy
+  test_images: prepared_data\ecg5000\ecg5000_test_images.npy
+  test_labels: prepared_data\ecg5000\ecg5000_test_labels.npy

@@ -1,0 +1,27 @@
+统一 RNN 模型训练日志
+============================================================
+训练时间: 20260615_105601
+本次运行目录: generated_boundaries\20260615_105601_ecg5000_gru
+数据集: ecg5000
+RNN 类型: gru
+RNN 层名: gru_feature
+输入形状: (140, 1)
+类别数: 5
+训练集形状: [500, 140, 1]
+测试集形状: [4500, 140, 1]
+归一化: {'normalization': 'none'}
+训练轮数: 15
+批大小: 128
+RNN 单元数: 128
+全连接单元数: 64
+Dropout: 0.2
+测试集准确率: 0.899556
+测试集损失: 0.438368
+模型保存路径: generated_boundaries\20260615_105601_ecg5000_gru\trained_ecg5000_gru_model_20260615_105601.h5
+配置保存路径: generated_boundaries\20260615_105601_ecg5000_gru\config_ecg5000_gru_20260615_105601.json
+历史保存路径: generated_boundaries\20260615_105601_ecg5000_gru\history_ecg5000_gru_20260615_105601.npz
+预处理数据路径:
+  train_images: prepared_data\ecg5000\ecg5000_train_images.npy
+  train_labels: prepared_data\ecg5000\ecg5000_train_labels.npy
+  test_images: prepared_data\ecg5000\ecg5000_test_images.npy
+  test_labels: prepared_data\ecg5000\ecg5000_test_labels.npy

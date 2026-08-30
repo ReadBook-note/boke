@@ -1,0 +1,35 @@
+{
+  "timestamp": "20260615_154404",
+  "dataset": "ecg5000",
+  "rnn_type": "lstm",
+  "mode": "random",
+  "model_path": "generated_boundaries/20260615_105404_ecg5000_lstm/trained_ecg5000_lstm_model_20260615_105404.h5",
+  "boundary_path": "generated_boundaries/boundaries_ecg5000_lstm_20260615_150908.npz",
+  "prepared_data_dir": "prepared_data",
+  "num_test": 4500,
+  "num_seeds": 1000,
+  "num_boundaries": 5,
+  "num_regions": 5,
+  "normalize_entropy": true,
+  "random_seed": 42,
+  "global_test_metrics": {
+    "avg_min_dist": 2.768441677093506,
+    "prox": 0.36121403772454624,
+    "Hdiv": 0.8356584386110675
+  },
+  "selected_metrics": {
+    "avg_min_dist": 2.7437338829040527,
+    "prox": 0.3644668320737071,
+    "Hdiv": 0.8399421425413786,
+    "seed_accuracy": 0.9
+  },
+  "ga_params": {
+    "pop_size": 40,
+    "num_gen": 30,
+    "cross_rate": 0.8,
+    "mut_rate": 0.05,
+    "lambda1": 1.0,
+    "lambda2": 0.5,
+    "elite_keep": 1
+  }
+}

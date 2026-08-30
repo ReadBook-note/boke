@@ -1,0 +1,47 @@
+Exp1 模糊测试实验结果
+============================================================
+运行目录: Exp1\Results\fashion_mnist_lstm\20260616_154602_random_ours
+数据集: fashion_mnist
+模型类型: lstm
+实验模式: random_ours
+种子模式: random
+变异模式: boundary_guided
+种子文件: Exp2/Seeds/selected_seeds_fashion_mnist_lstm_random_20260615_153758.npz
+模型文件: generated_boundaries/20260615_101756_fashion_mnist_lstm/trained_fashion_mnist_lstm_model_20260615_101756.h5
+边界文件: generated_boundaries/boundaries_fashion_mnist_lstm_20260615_150418.npz
+
+[核心指标]
+num_seeds: 1000
+num_fuzzed: 1000
+seed_accuracy: 0.900000
+fuzz_accuracy: 0.216000
+num_errors: 784
+BTR: 0.784000
+avg_min_dist: 2.240443
+prox: 0.446340
+Hdiv: 0.855518
+num_triggered_during_generation: 784
+avg_iter_used: 5.390000
+
+[种子初始边界指标]
+seed_avg_min_dist: 3.118669
+seed_prox: 0.320650
+seed_Hdiv: 0.745499
+
+[参数]
+num_iter: 10
+num_candidates: 3
+num_guidance: 3
+base_epsilon: 0.1
+noise_scale: 0.05
+gamma_hidden: 0.2
+geometry_weight: 1.0
+output_weight: 1.0
+hidden_weight: 1.0
+stop_on_misclassify: True
+min_change_thresh: 0.001
+random_select_by: confidence
+clip_min: 0.0
+clip_max: 1.0
+random_seed: 42
+normalize_entropy: True

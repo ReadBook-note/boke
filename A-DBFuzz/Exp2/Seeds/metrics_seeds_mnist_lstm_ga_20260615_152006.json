@@ -1,0 +1,36 @@
+{
+  "timestamp": "20260615_152006",
+  "dataset": "mnist",
+  "rnn_type": "lstm",
+  "mode": "ga",
+  "model_path": "C:\\4-Code\\A-DBFuzz\\generated_boundaries\\20260615_100525_mnist_lstm\\trained_mnist_lstm_model_20260615_100525.h5",
+  "boundary_path": "generated_boundaries/boundaries_mnist_lstm_20260615_144627.npz",
+  "prepared_data_dir": "prepared_data",
+  "num_test": 10000,
+  "num_seeds": 1000,
+  "num_boundaries": 313,
+  "num_regions": 313,
+  "normalize_entropy": true,
+  "random_seed": 42,
+  "global_test_metrics": {
+    "avg_min_dist": 3.250365734100342,
+    "prox": 0.3076576849282501,
+    "Hdiv": 0.7264135564230898
+  },
+  "selected_metrics": {
+    "avg_min_dist": 3.203935146331787,
+    "prox": 0.31211617938763425,
+    "Hdiv": 0.7597762574877998,
+    "seed_accuracy": 0.981,
+    "best_fitness": 0.6920043081315341
+  },
+  "ga_params": {
+    "pop_size": 40,
+    "num_gen": 30,
+    "cross_rate": 0.8,
+    "mut_rate": 0.05,
+    "lambda1": 1.0,
+    "lambda2": 0.5,
+    "elite_keep": 1
+  }
+}

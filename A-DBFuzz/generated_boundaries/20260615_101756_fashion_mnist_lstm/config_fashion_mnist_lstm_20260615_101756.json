@@ -1,0 +1,61 @@
+{
+  "timestamp": "20260615_101756",
+  "run_dir": "generated_boundaries\\20260615_101756_fashion_mnist_lstm",
+  "run_dir_name": "20260615_101756_fashion_mnist_lstm",
+  "dataset": "fashion_mnist",
+  "rnn_type": "lstm",
+  "rnn_layer_name": "lstm_feature",
+  "model_path": "generated_boundaries\\20260615_101756_fashion_mnist_lstm\\trained_fashion_mnist_lstm_model_20260615_101756.h5",
+  "history_path": "generated_boundaries\\20260615_101756_fashion_mnist_lstm\\history_fashion_mnist_lstm_20260615_101756.npz",
+  "log_path": "generated_boundaries\\20260615_101756_fashion_mnist_lstm\\train_log_fashion_mnist_lstm_20260615_101756.txt",
+  "config_path": "generated_boundaries\\20260615_101756_fashion_mnist_lstm\\config_fashion_mnist_lstm_20260615_101756.json",
+  "epochs": 15,
+  "batch_size": 128,
+  "rnn_units": 128,
+  "dense_units": 64,
+  "dropout": 0.2,
+  "test_loss": 0.3163674473762512,
+  "test_acc": 0.885699987411499,
+  "data_meta": {
+    "dataset": "fashion_mnist",
+    "num_classes": 10,
+    "time_steps": 28,
+    "input_dim": 28,
+    "train_shape": [
+      60000,
+      28,
+      28
+    ],
+    "test_shape": [
+      10000,
+      28,
+      28
+    ],
+    "label_map": {
+      "0": 0,
+      "1": 1,
+      "2": 2,
+      "3": 3,
+      "4": 4,
+      "5": 5,
+      "6": 6,
+      "7": 7,
+      "8": 8,
+      "9": 9
+    },
+    "normalization": {
+      "normalization": "divide255",
+      "scale": 255.0
+    },
+    "train_min": 0.0,
+    "train_max": 1.0,
+    "test_min": 0.0,
+    "test_max": 1.0
+  },
+  "prepared_data_paths": {
+    "train_images": "prepared_data\\fashion_mnist\\fashion_mnist_train_images.npy",
+    "train_labels": "prepared_data\\fashion_mnist\\fashion_mnist_train_labels.npy",
+    "test_images": "prepared_data\\fashion_mnist\\fashion_mnist_test_images.npy",
+    "test_labels": "prepared_data\\fashion_mnist\\fashion_mnist_test_labels.npy"
+  }
+}

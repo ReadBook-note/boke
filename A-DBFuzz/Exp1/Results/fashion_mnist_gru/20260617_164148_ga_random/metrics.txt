@@ -1,0 +1,48 @@
+Exp1 模糊测试实验结果
+============================================================
+运行目录: Exp1\Results\fashion_mnist_gru\20260617_164148_ga_random
+数据集: fashion_mnist
+模型类型: gru
+实验模式: ga_random
+种子模式: ga
+变异模式: random
+种子文件: Exp2/Seeds/selected_seeds_fashion_mnist_gru_ga_20260615_154019.npz
+模型文件: generated_boundaries/20260615_102042_fashion_mnist_gru/trained_fashion_mnist_gru_model_20260615_102042.h5
+边界文件: generated_boundaries/boundaries_fashion_mnist_gru_20260615_150654.npz
+
+[核心指标]
+num_seeds: 1000
+num_fuzzed: 1000
+seed_accuracy: 0.872000
+fuzz_accuracy: 0.436000
+num_errors: 564
+BTR: 0.564000
+avg_min_dist: 2.804322
+prox: 0.356592
+Hdiv: 0.836000
+num_triggered_during_generation: 564
+avg_iter_used: 7.203000
+
+[种子初始边界指标]
+seed_avg_min_dist: 3.330687
+seed_prox: 0.300238
+seed_Hdiv: 0.802793
+
+[参数]
+num_iter: 10
+num_candidates: 3
+num_guidance: 3
+base_epsilon: 0.1
+noise_scale: 0.05
+gamma_hidden: 0.2
+geometry_weight: 1.0
+output_weight: 1.0
+hidden_weight: 1.0
+stop_on_misclassify: True
+min_change_thresh: 0.001
+random_select_by: confidence
+pure_random: True
+clip_min: 0.0
+clip_max: 1.0
+random_seed: 42
+normalize_entropy: True

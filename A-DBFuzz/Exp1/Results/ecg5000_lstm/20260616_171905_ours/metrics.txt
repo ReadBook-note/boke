@@ -1,0 +1,47 @@
+Exp1 模糊测试实验结果
+============================================================
+运行目录: Exp1\Results\ecg5000_lstm\20260616_171905_ours
+数据集: ecg5000
+模型类型: lstm
+实验模式: ours
+种子模式: ga
+变异模式: boundary_guided
+种子文件: Exp2/Seeds/selected_seeds_ecg5000_lstm_ga_20260615_154427.npz
+模型文件: generated_boundaries/20260615_105404_ecg5000_lstm/trained_ecg5000_lstm_model_20260615_105404.h5
+边界文件: generated_boundaries/boundaries_ecg5000_lstm_20260615_150908.npz
+
+[核心指标]
+num_seeds: 1000
+num_fuzzed: 1000
+seed_accuracy: 0.883000
+fuzz_accuracy: 0.850000
+num_errors: 150
+BTR: 0.150000
+avg_min_dist: 2.129182
+prox: 0.469664
+Hdiv: 0.880269
+num_triggered_during_generation: 150
+avg_iter_used: 8.861000
+
+[种子初始边界指标]
+seed_avg_min_dist: 2.679929
+seed_prox: 0.373144
+seed_Hdiv: 0.902207
+
+[参数]
+num_iter: 10
+num_candidates: 3
+num_guidance: 3
+base_epsilon: 0.1
+noise_scale: 0.05
+gamma_hidden: 0.2
+geometry_weight: 1.0
+output_weight: 1.0
+hidden_weight: 1.0
+stop_on_misclassify: True
+min_change_thresh: 0.001
+random_select_by: confidence
+clip_min: None
+clip_max: None
+random_seed: 42
+normalize_entropy: True

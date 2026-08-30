@@ -1,0 +1,55 @@
+{
+  "timestamp": "20260615_105601",
+  "run_dir": "generated_boundaries\\20260615_105601_ecg5000_gru",
+  "run_dir_name": "20260615_105601_ecg5000_gru",
+  "dataset": "ecg5000",
+  "rnn_type": "gru",
+  "rnn_layer_name": "gru_feature",
+  "model_path": "generated_boundaries\\20260615_105601_ecg5000_gru\\trained_ecg5000_gru_model_20260615_105601.h5",
+  "history_path": "generated_boundaries\\20260615_105601_ecg5000_gru\\history_ecg5000_gru_20260615_105601.npz",
+  "log_path": "generated_boundaries\\20260615_105601_ecg5000_gru\\train_log_ecg5000_gru_20260615_105601.txt",
+  "config_path": "generated_boundaries\\20260615_105601_ecg5000_gru\\config_ecg5000_gru_20260615_105601.json",
+  "epochs": 15,
+  "batch_size": 128,
+  "rnn_units": 128,
+  "dense_units": 64,
+  "dropout": 0.2,
+  "test_loss": 0.43836793303489685,
+  "test_acc": 0.8995555639266968,
+  "data_meta": {
+    "dataset": "ecg5000",
+    "num_classes": 5,
+    "time_steps": 140,
+    "input_dim": 1,
+    "train_shape": [
+      500,
+      140,
+      1
+    ],
+    "test_shape": [
+      4500,
+      140,
+      1
+    ],
+    "label_map": {
+      "1.0": 0,
+      "2.0": 1,
+      "3.0": 2,
+      "4.0": 3,
+      "5.0": 4
+    },
+    "normalization": {
+      "normalization": "none"
+    },
+    "train_min": -5.79764461517334,
+    "train_max": 4.058127403259277,
+    "test_min": -7.090373992919922,
+    "test_max": 7.402102947235107
+  },
+  "prepared_data_paths": {
+    "train_images": "prepared_data\\ecg5000\\ecg5000_train_images.npy",
+    "train_labels": "prepared_data\\ecg5000\\ecg5000_train_labels.npy",
+    "test_images": "prepared_data\\ecg5000\\ecg5000_test_images.npy",
+    "test_labels": "prepared_data\\ecg5000\\ecg5000_test_labels.npy"
+  }
+}

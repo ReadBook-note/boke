@@ -1,0 +1,47 @@
+Exp1 模糊测试实验结果
+============================================================
+运行目录: Exp1\Results\ecg5000_gru\20260616_175052_random_ours
+数据集: ecg5000
+模型类型: gru
+实验模式: random_ours
+种子模式: random
+变异模式: boundary_guided
+种子文件: Exp2/Seeds/selected_seeds_ecg5000_gru_random_20260615_154518.npz
+模型文件: generated_boundaries/20260615_105601_ecg5000_gru/trained_ecg5000_gru_model_20260615_105601.h5
+边界文件: generated_boundaries/boundaries_ecg5000_gru_20260615_151026.npz
+
+[核心指标]
+num_seeds: 1000
+num_fuzzed: 1000
+seed_accuracy: 0.880000
+fuzz_accuracy: 0.854000
+num_errors: 146
+BTR: 0.146000
+avg_min_dist: 2.694310
+prox: 0.371153
+Hdiv: 0.694147
+num_triggered_during_generation: 146
+avg_iter_used: 8.829000
+
+[种子初始边界指标]
+seed_avg_min_dist: 3.247851
+seed_prox: 0.307896
+seed_Hdiv: 0.681750
+
+[参数]
+num_iter: 10
+num_candidates: 3
+num_guidance: 3
+base_epsilon: 0.1
+noise_scale: 0.05
+gamma_hidden: 0.2
+geometry_weight: 1.0
+output_weight: 1.0
+hidden_weight: 1.0
+stop_on_misclassify: True
+min_change_thresh: 0.001
+random_select_by: confidence
+clip_min: None
+clip_max: None
+random_seed: 42
+normalize_entropy: True
